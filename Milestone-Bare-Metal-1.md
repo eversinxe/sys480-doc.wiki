@@ -1,0 +1,1 @@
+You have been assigned your own physical server, located in a fully functional but tiny data center in Foster.  Your job will be to access and reinstall ESXi 6.7x on this server and deploy basic services such as networking, firewall and a management virtual machine.
