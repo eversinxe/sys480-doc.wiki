@@ -42,7 +42,9 @@ refresh the machine
 ### Logging into vmware ESXi
 
 - super13.cyber.local/
-- same user and pass as supermicro
+- user: root
+- pass: Badpassword123!
+
 
 ### Adding isos
 
