@@ -51,3 +51,9 @@ The requirements for this lab are:
 - Do a disk cleanup and select all of the options
 
 
+## Installation of ADDS, DNS, and DHCP
+
+- on server19 configure the IP address and hostname and install the features of ADDS, DNS, and DHCP
+
+
+
