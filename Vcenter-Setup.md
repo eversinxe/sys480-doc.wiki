@@ -18,5 +18,8 @@ Write the following commands:
 
 ### vcenter installation preferences 
 
-- Configure the settings so it looks like the ones below.
+- Configure the settings so it looks like the ones below:
+
+![image](https://user-images.githubusercontent.com/45649109/136284264-f4487c9f-8164-420d-af15-2c12bf051b95.png)
+
 
