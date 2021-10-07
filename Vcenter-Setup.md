@@ -22,4 +22,12 @@ Write the following commands:
 
 ![image](https://user-images.githubusercontent.com/45649109/136284264-f4487c9f-8164-420d-af15-2c12bf051b95.png)
 
+### after installation
+
+- after the installation is done - then you can log in to vcenter from xubuntu
+
+    - administrator@cyber.local
+
+- Add the hosts to the newly created vcenter
+
 
