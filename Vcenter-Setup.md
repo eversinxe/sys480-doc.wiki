@@ -30,4 +30,8 @@ Write the following commands:
 
 - Add the hosts to the newly created vcenter
 
+### Video preview
+
+
+
 
