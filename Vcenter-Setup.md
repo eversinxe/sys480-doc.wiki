@@ -32,7 +32,7 @@ Write the following commands:
 
 ### Video preview
 
-- https://user-images.githubusercontent.com/45649109/136412094-6d8b4897-76f1-4612-acc3-269c00c8810e.mp4
+- Link to [video](https://user-images.githubusercontent.com/45649109/136412094-6d8b4897-76f1-4612-acc3-269c00c8810e.mp4) 
 
 
 
