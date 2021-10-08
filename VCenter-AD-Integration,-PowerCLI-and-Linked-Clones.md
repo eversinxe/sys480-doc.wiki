@@ -18,7 +18,10 @@
 
 - go to menu and scroll down to single sign on --> configuration
 - go to identity sources tab 
-
+![image](https://user-images.githubusercontent.com/45649109/136415282-c39df704-1fdf-4999-99bc-11b5cc82ef93.png)
 - go to menu and scroll down to single sign on --> users and groups
 - go to groups tab
-- seelect adminstrators
+- select administrators
+- select add member 
+- search for Domain Admins
+- Choose and save
