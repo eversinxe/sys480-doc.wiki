@@ -93,4 +93,83 @@
     `pwsh`
 
 - get the version table 
+![image](https://user-images.githubusercontent.com/45649109/136493241-243889c3-9f81-45ee-9296-3256d565e235.png)
+
+- Install powerCLI and check
+
+    `Install-Module VMware.PowerCLI -Scope CurrentUser`
+   
+    `Get-Module VMware.PowerCLI -ListAvailable`
+
+- Do the certificate authority and set it to ignore: 
+
+    `Set-PowerCLIConfiguration -InvalidCertificateAction Ignore`
+
+- Connect to vcenter
+
+    `Connect-VIServer -Server vcenter.jacob.local`
+
+    - log in with windows server credentials
+
+- Basic command to show vms
+
+    `Get-VM`
+
+### Create new folder
+
+- go to datacenter and right click --> new vm and template folder
+- move centos7 vm to this folder
+
+### configure new base vm 
+
+- Type the following command to copy centos7 vm:
+
+    `$base_vm = Get-VM -Name centos7.2009.base`
+
+    `$base_vm`
+
+### create snapshot of new vm
+
+    `$snapshot = Get-Snapshot -VM $base_vm -Name "Base"`
+
+    `$snapshot`
+
+### create vmhost
+
+    `$vmhost = Get-VMHost -Name super13.cyber.local`
+
+    `$vmhost`
+
+### add it to the datastore
+
+    `$vmhost | Get-Datastore`
+
+### datastore commands
+
+    `$dstore = Get-Datastore datastore1-super1`
+
+    `$dstore`
+
+### create new cloned vm 
+
+    `$newvm = New-VM -Name "fog" $base_vm -LinkedClone -Reference $snapshot -VMHost $vmhost -Datastore $dstore`
+
+### get the new vm 
+
+    `Get-VM -Name fog`
+
+### change network adapter
+
+    `$newvm | Get-NetworkAdapter`
+
+    `$newvm | Get-NetworkAdapter | Set-NetworkAdapter -NetworkName 480-WAN -Confirm:$false`
+
+### start vm 
+
+    `$newvm | Start-VM`
+
+### log into fog with the newly configured network
+
+
+
 
