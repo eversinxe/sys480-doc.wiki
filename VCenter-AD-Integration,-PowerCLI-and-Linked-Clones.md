@@ -1,5 +1,8 @@
 # Milestone 4 - VCenter AD Integration, PowerCLI and Linked Clones
 
+
+## Milestone 4.1
+
 ### Vsphere configuration
 
 - go to menu and scroll down to single sign on --> configuration 
@@ -25,3 +28,13 @@
 - select add member 
 - search for Domain Admins
 - Choose and save
+![image](https://user-images.githubusercontent.com/45649109/136415653-52aae028-251e-45b0-9f16-bc8b77f4223f.png)
+
+
+## Milestone 4.2
+
+### Licensing Vcenter and EsXi
+
+- Right click on vcenter.jacob.local --> Assign license
+- New license and paste license key
+
