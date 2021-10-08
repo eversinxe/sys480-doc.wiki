@@ -50,3 +50,4 @@
 
 - go into datstore and add the centos7 iso
 - create new virtual machine 
+- do the works and configure
