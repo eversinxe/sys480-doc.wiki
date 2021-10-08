@@ -40,5 +40,13 @@
 ![image](https://user-images.githubusercontent.com/45649109/136420043-68ddcbd3-a55c-42c4-afec-f2d3a9e5585f.png)
 - right click on super13.cyber.local --> assign license
 - New license and paste license key
+![image](https://user-images.githubusercontent.com/45649109/136420680-74dd2a50-dcd2-4102-be34-753c8486f807.png)
+- Now fully licensed
 
 
+## Milestone 4.3
+
+### Create new base image for centos 7
+
+- go into datstore and add the centos7 iso
+- create new virtual machine 
