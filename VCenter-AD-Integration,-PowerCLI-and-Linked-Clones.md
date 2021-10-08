@@ -37,4 +37,8 @@
 
 - Right click on vcenter.jacob.local --> Assign license
 - New license and paste license key
+![image](https://user-images.githubusercontent.com/45649109/136420043-68ddcbd3-a55c-42c4-afec-f2d3a9e5585f.png)
+- right click on super13.cyber.local --> assign license
+- New license and paste license key
+
 
