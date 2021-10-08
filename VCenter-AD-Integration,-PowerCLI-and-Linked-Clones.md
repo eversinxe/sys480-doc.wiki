@@ -51,3 +51,46 @@
 - go into datstore and add the centos7 iso
 - create new virtual machine 
 - do the works and configure
+![image](https://user-images.githubusercontent.com/45649109/136496946-ad08cd6a-a417-47f3-b359-7be5c7dd5028.png)
+- turn on and go to software selection 
+- click on infrastructure server
+- begin installation
+- set password and create user (deployer)
+
+### after install
+
+- log in with credentials 
+- go into nmtui and click _automatically connect_
+- restart network
+- update
+
+    `yum update -y`
+
+- clean up yum cache 
+
+    `yum clean all`
+
+- vmware is already configured 
+
+    `sys-unconfig`
+
+### configure centos7 (continued)
+
+- change CD/DVD drive to host device
+- take snapshot
+
+
+# milestone 4.4
+
+### install powershell via snap
+
+- run the following command to download powershell:
+
+    `sudo snap install powershell --classic`
+
+- launch powershell
+
+    `pwsh`
+
+- get the version table 
+
