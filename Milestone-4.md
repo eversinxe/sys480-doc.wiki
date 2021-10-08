@@ -1,0 +1,1 @@
+In this milestone we are going to begin using an Active Directory login to vcenter.  We will also install powershell and powercli on xubuntu-wan and hand craft the creation of a linked clone of a centos image to be used in Milestone 5.
