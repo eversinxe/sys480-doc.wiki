@@ -170,6 +170,7 @@
 
 ### log into fog with the newly configured network
 
+![image](https://user-images.githubusercontent.com/45649109/136500032-17adda0f-fd1a-4753-b3d6-712b2fa469dd.png)
 
 
 
